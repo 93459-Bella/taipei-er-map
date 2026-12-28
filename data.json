@@ -1,44 +1,44 @@
 {
- "dataTime": "2026-12-28T09:45:00+08:00",
- "fetchedAt": "2026-12-28T09:50:10.688359+08:00",
+ "dataTime": "2026-12-28T10:15:00+08:00",
+ "fetchedAt": "2026-12-28T10:22:52.261193+08:00",
  "source": "健保署官方接口",
  "sourceNote": "衛生福利部中央健康保險署「重度級急救責任醫院急診即時訊息」",
  "hospitals": [
   {
    "code": "1301200010",
-   "seen": 5,
+   "seen": 2,
    "stretcher": 0,
-   "admit": 15,
+   "admit": 16,
    "icu": 0,
    "full": false
   },
   {
    "code": "1331040513",
-   "seen": 2,
+   "seen": 4,
    "stretcher": 0,
-   "admit": 32,
+   "admit": 34,
    "icu": 2,
    "full": false
   },
   {
    "code": "1301170017",
-   "seen": 2,
+   "seen": 6,
    "stretcher": 0,
-   "admit": 20,
+   "admit": 19,
    "icu": 0,
    "full": false
   },
   {
    "code": "1231050017",
-   "seen": 10,
+   "seen": 7,
    "stretcher": 0,
    "admit": 20,
-   "icu": 2,
+   "icu": 1,
    "full": false
   },
   {
    "code": "1131050515",
-   "seen": 1,
+   "seen": 0,
    "stretcher": 0,
    "admit": 17,
    "icu": 2,
@@ -54,9 +54,9 @@
   },
   {
    "code": "0401180014",
-   "seen": 1,
+   "seen": 2,
    "stretcher": 0,
-   "admit": 78,
+   "admit": 75,
    "icu": 2,
    "full": false
   },
@@ -65,7 +65,7 @@
    "seen": 3,
    "stretcher": 0,
    "admit": 27,
-   "icu": 2,
+   "icu": 1,
    "full": false
   },
   {
@@ -78,9 +78,9 @@
   },
   {
    "code": "0601160016",
-   "seen": 7,
+   "seen": 8,
    "stretcher": 0,
-   "admit": 11,
+   "admit": 14,
    "icu": 0,
    "full": false
   },
@@ -96,31 +96,31 @@
    "code": "1101020018",
    "seen": 0,
    "stretcher": 0,
-   "admit": 7,
+   "admit": 9,
    "icu": 3,
    "full": false
   },
   {
    "code": "1131010011",
    "seen": 3,
-   "stretcher": 10,
-   "admit": 21,
+   "stretcher": 9,
+   "admit": 24,
    "icu": 1,
    "full": false
   },
   {
    "code": "1131100010",
-   "seen": 1,
+   "seen": 3,
    "stretcher": 0,
-   "admit": 22,
+   "admit": 23,
    "icu": 1,
    "full": false
   },
   {
    "code": "1132070011",
-   "seen": 6,
+   "seen": 5,
    "stretcher": 0,
-   "admit": 96,
+   "admit": 95,
    "icu": 6,
    "full": false
   }
