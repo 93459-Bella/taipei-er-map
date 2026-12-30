@@ -1,22 +1,22 @@
 {
- "dataTime": "2026-12-31T01:30:00+08:00",
- "fetchedAt": "2026-12-31T01:38:02.067734+08:00",
+ "dataTime": "2026-12-31T06:45:00+08:00",
+ "fetchedAt": "2026-12-31T06:59:24.263087+08:00",
  "source": "健保署官方接口",
  "sourceNote": "衛生福利部中央健康保險署「重度級急救責任醫院急診即時訊息」",
  "hospitals": [
   {
    "code": "1301200010",
-   "seen": 1,
+   "seen": 0,
    "stretcher": 0,
-   "admit": 25,
-   "icu": 0,
+   "admit": 28,
+   "icu": 1,
    "full": false
   },
   {
    "code": "1331040513",
-   "seen": 2,
+   "seen": 1,
    "stretcher": 0,
-   "admit": 43,
+   "admit": 46,
    "icu": 0,
    "full": false
   },
@@ -24,13 +24,13 @@
    "code": "1301170017",
    "seen": 0,
    "stretcher": 0,
-   "admit": 15,
+   "admit": 17,
    "icu": 0,
    "full": false
   },
   {
    "code": "1231050017",
-   "seen": 4,
+   "seen": 2,
    "stretcher": 0,
    "admit": 14,
    "icu": 0,
@@ -38,15 +38,15 @@
   },
   {
    "code": "1131050515",
-   "seen": 1,
+   "seen": 0,
    "stretcher": 0,
-   "admit": 16,
+   "admit": 17,
    "icu": 4,
    "full": false
   },
   {
    "code": "0101020017",
-   "seen": 1,
+   "seen": 0,
    "stretcher": 0,
    "admit": 11,
    "icu": 0,
@@ -54,47 +54,47 @@
   },
   {
    "code": "0401180014",
-   "seen": 1,
+   "seen": 0,
    "stretcher": 0,
-   "admit": 59,
+   "admit": 61,
    "icu": 0,
    "full": false
   },
   {
    "code": "1101100011",
-   "seen": 3,
+   "seen": 1,
    "stretcher": 0,
-   "admit": 35,
-   "icu": 3,
+   "admit": 32,
+   "icu": 2,
    "full": false
   },
   {
    "code": "0501110514",
    "seen": 0,
    "stretcher": 0,
-   "admit": 36,
+   "admit": 34,
    "icu": 4,
    "full": false
   },
   {
    "code": "0601160016",
-   "seen": 5,
+   "seen": 6,
    "stretcher": 0,
-   "admit": 19,
-   "icu": 3,
+   "admit": 18,
+   "icu": 2,
    "full": false
   },
   {
    "code": "1101150011",
-   "seen": 6,
+   "seen": 0,
    "stretcher": 0,
-   "admit": 16,
+   "admit": 19,
    "icu": 0,
-   "full": true
+   "full": false
   },
   {
    "code": "1101020018",
-   "seen": 1,
+   "seen": 0,
    "stretcher": 0,
    "admit": 5,
    "icu": 0,
@@ -102,9 +102,9 @@
   },
   {
    "code": "1131010011",
-   "seen": 3,
-   "stretcher": 13,
-   "admit": 33,
+   "seen": 1,
+   "stretcher": 5,
+   "admit": 40,
    "icu": 0,
    "full": false
   },
@@ -118,10 +118,10 @@
   },
   {
    "code": "1132070011",
-   "seen": 4,
-   "stretcher": 39,
-   "admit": 101,
-   "icu": 7,
+   "seen": 2,
+   "stretcher": 0,
+   "admit": 96,
+   "icu": 6,
    "full": true
   }
  ]
